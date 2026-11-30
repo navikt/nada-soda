@@ -19,7 +19,7 @@ RUN python3 -m venv venv --without-pip
 RUN pip --python venv/bin/python install -r requirements.txt
 
 
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/python:3.14@sha256:ab3bf06a39190308d236319c32dd7c5712762045a28160494d46784e309aaf94
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/python:3.14@sha256:b3abe316ff6f768268a5d909e98e43ec412170981899e64ceb0eae75b046777c
 
 ARG USER=soda
 ARG UID=1069
